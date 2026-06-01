@@ -1,0 +1,14 @@
+# 专为声纳 OBB 旋转框任务定制的数据集配置
+
+path: /root/autodl-tmp/UnderWaterObjectDetection-main/SIMD_Final
+train: train/images
+val: val/images
+test: test/images
+
+# 类别数必须和下面的 names 数量完全一致！
+nc: 2
+
+# 具体的类别名称
+names: 
+  0: MILCO
+  1: NOMBO

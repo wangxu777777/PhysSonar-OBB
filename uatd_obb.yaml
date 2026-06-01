@@ -1,0 +1,18 @@
+# uatd_obb.yaml
+path: /root/autodl-tmp/UnderWaterObjectDetection-main/UATD_OBB_Format  # 改成这个新生成的文件夹名
+train: images/train    # 脚本默认生成的子文件夹是这个
+val: images/val
+test: images/test
+
+nc: 10
+names:
+  0: cube
+  1: ball
+  2: cylinder
+  3: human body
+  4: tyre
+  5: circle cage
+  6: square cage
+  7: metal bucket
+  8: plane
+  9: ROV

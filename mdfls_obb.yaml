@@ -1,0 +1,23 @@
+# MDFLS OBB Dataset Config (8:1:1 Split)
+path: datasets/MDFLS_OBB # 此路径需与上方脚本 OUTPUT_DIR 保持一致
+train: images/train
+val: images/val
+test: images/test
+
+# 必须声明任务类型为 obb
+task: obb 
+
+# Classes (11 classes for MDFLS)
+names:
+  0: Bottle
+  1: Can
+  2: Chain
+  3: Drink-carton
+  4: Hook
+  5: Propeller
+  6: Shampoo-bottle
+  7: Standing-bottle
+  8: Tire
+  9: Valve
+  10: Wall
+  
