@@ -79,7 +79,4 @@ Our method demonstrates superior robustness across different acoustic modalities
 1. **Repository Link**: Ensure the URL matches your actual GitHub repository.
 2. Consistency: This README reflects the technical contributions described in your manuscript.  
 3. Visuals: If your GitHub allows, consider adding screenshots of your `Figure 3` qualitative results to this README to showcase the robustness of your model.  
-
-
-hmad, Hema & China
 </div>
